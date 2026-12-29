@@ -22,7 +22,7 @@ Neeki Patel's personal homepage: one static page served by GitHub Pages at https
 
 - **No titles.** No job title, tagline or role line ("Web Developer", "SVP of Engineering", "Software Engineer"), and no section headings. The stack shows the work.
 - **No contact details.** Never put the owner's address, email or phone number on the page, in metadata, or in commits, even though they appear in the resume.
-- **Only GitHub and LinkedIn** as links, unless the owner adds more. X was removed on purpose.
+- **Only GitHub, LinkedIn and fab** (`/fab/`) as links, unless the owner adds more. X was removed on purpose.
 - The visual style follows the fab site (https://www.neekipatel.com/fab/, source in `~/np/fab/site`). When in doubt, match fab's `DESIGN.md`.
 
 ## Checking a change
