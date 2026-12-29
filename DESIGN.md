@@ -6,7 +6,7 @@ How the homepage looks and why. [AGENTS.md](AGENTS.md) covers how to edit and pu
 
 - **One page**, replacing a 13-year-old Bootstrap + jQuery site that said "Web Developer".
 - **Match the fab site** (https://www.neekipatel.com/fab/): same palette, type, hairlines and isometric drawing style.
-- **No titles.** No job title, tagline or headings. Just the name, three links, and a picture of the work.
+- **No titles.** No job title, tagline or headings. Just the name, links to GitHub and LinkedIn, and a picture of the work. (X was dropped after the first PR.)
 - **Show the range of technologies** visually, so a visitor sees a software engineer who has worked across many stacks, without the page saying so.
 - **Private:** no address, email or phone number.
 
@@ -21,7 +21,7 @@ The Timeline was dropped partly because the resume doesn't say which technologie
 
 ## The page
 
-- **Left:** the name as a large `h1`, then a row of mono links: `github ↗`, `linkedin ↗`, `x ↗`, underlined in machine orange.
+- **Left:** the name as a large `h1`, then a row of mono links: `github ↗` and `linkedin ↗`, underlined in machine orange.
 - **Right:** the stack, an isometric SVG of five floating plates, one per kind of technology, top to bottom: languages, frameworks, databases, cloud, data. Each technology is a block with its name printed on the front face. The tier name sits in mono to the right of its plate.
 - Below 900px the two columns stack: name and links, then the stack underneath.
 - Everything is left-aligned. There is no nav, footer or JavaScript, and nothing moves.
