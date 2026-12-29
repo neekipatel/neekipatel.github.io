@@ -21,7 +21,7 @@ The Timeline was dropped partly because the resume doesn't say which technologie
 
 ## The page
 
-- **Left:** the name as a large `h1`, then a row of mono links: `github ↗` and `linkedin ↗`, underlined in machine orange.
+- **Left:** the name as a large `h1`, then a row of mono links, `github ↗` and `linkedin ↗`, each led by the site's monochrome logo in `--ink` and underlined in machine orange.
 - **Right:** the stack, an isometric SVG of five floating plates, one per kind of technology, top to bottom: languages, frameworks, databases, cloud, data. Each technology is a block with its name printed on the front face. The tier name sits in mono to the right of its plate.
 - Below 900px the two columns stack: name and links, then the stack underneath.
 - Everything is left-aligned. There is no nav, footer or JavaScript, and nothing moves.
